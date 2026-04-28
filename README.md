@@ -1,4 +1,3 @@
-# README.md content:
 # # Python Calculator
 # A command-line calculator built with Python.
 # 
@@ -16,7 +15,3 @@
 # - Error handling
 # - Input validation
 
-# Git commands:
-# git add .
-# git commit -m 'feat: complete calculator with history'
-# git push origin main
